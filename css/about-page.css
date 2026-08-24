@@ -1,0 +1,398 @@
+/* =========================================================
+   ABOUT PAGE — CLEAN, SHORT COMPANY PROFILE
+========================================================= */
+.about-header {
+  position: absolute
+}
+
+.about-page {
+  padding-top: 82px;
+  background: #fff
+}
+
+.about-breadcrumb {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding-top: 28px;
+  font-size: 14px;
+  color: #171a2b
+}
+
+.about-breadcrumb a {
+  font-weight: 600
+}
+
+.about-breadcrumb span {
+  color: #a2a7b2;
+  font-size: 20px;
+  line-height: 1
+}
+
+.about-breadcrumb strong {
+  color: #e33124;
+  font-weight: 600
+}
+
+.about-intro-page {
+  padding: 26px 0 46px;
+  text-align: center
+}
+
+.about-narrow {
+  max-width: 900px
+}
+
+.about-intro-page h1 {
+  font-size: clamp(38px, 4.3vw, 58px);
+  letter-spacing: -.045em;
+  color: #171a2b
+}
+
+.about-red-line {
+  width: 42px;
+  height: 3px;
+  background: #e33124;
+  margin: 16px auto 18px
+}
+
+.about-intro-page p {
+  max-width: 850px;
+  margin: 0 auto;
+  color: #59627a;
+  font-size: 17px;
+  line-height: 1.7
+}
+
+.why-choose {
+  padding: 34px 0 48px;
+  background: #f7f9fc
+}
+
+.about-section-heading {
+  text-align: center;
+  margin-bottom: 20px
+}
+
+.about-section-heading h2 {
+  font-size: clamp(30px, 3.2vw, 42px);
+  color: #171a2b;
+  letter-spacing: -.04em
+}
+
+.about-section-heading span {
+  display: block;
+  width: 36px;
+  height: 3px;
+  background: #e33124;
+  margin: 10px auto 0
+}
+
+.why-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid #dfe3eb
+}
+
+.why-item {
+  padding: 26px 24px 10px;
+  text-align: center;
+  border-right: 1px solid #dfe3eb
+}
+
+.why-item:last-child {
+  border-right: 0
+}
+
+.why-icon {
+  height: 64px;
+  display: grid;
+  place-items: center;
+  margin-bottom: 14px;
+  color: #e33124
+}
+
+.why-icon svg {
+  width: 58px;
+  height: 58px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2.5;
+  stroke-linecap: round;
+  stroke-linejoin: round
+}
+
+.why-item h3 {
+  font-size: 16px;
+  color: #171a2b;
+  margin-bottom: 12px;
+  letter-spacing: -.01em
+}
+
+.why-item p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: #4f596f
+}
+
+.capabilities-page {
+  padding: 50px 0 22px;
+  background: #fff
+}
+
+.capabilities-container {
+  max-width: 980px
+}
+
+.capabilities-page .about-section-heading {
+  margin-bottom: 8px
+}
+
+.capability-list {
+  border-top: 0 solid #e2e5ec
+}
+
+.capability-item {
+  display: grid;
+  grid-template-columns: 20px 1fr;
+  gap: 10px;
+  padding: 18px 6px;
+  border-bottom: 1px solid #e2e5ec
+}
+
+.capability-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #e33124;
+  margin-top: 9px
+}
+
+.capability-item h3 {
+  font-family: Manrope, Inter, sans-serif;
+  font-size: 16px;
+  line-height: 1.35;
+  color: #171a2b;
+  margin-bottom: 5px
+}
+
+.capability-item p {
+  font-size: 13px;
+  line-height: 1.65;
+  color: #505a70
+}
+
+.about-contact-section {
+  padding: 30px 0 42px;
+  background: #fff
+}
+
+.about-contact-card {
+  display: grid;
+  grid-template-columns: 110px 1fr auto;
+  align-items: center;
+  gap: 28px;
+  padding: 22px 38px;
+  background: linear-gradient(90deg, #fff0ef 0%, #fff5f4 65%, #fff0ef 100%);
+  border-radius: 7px;
+  position: relative;
+  overflow: hidden
+}
+
+.about-contact-card:after {
+  content: "";
+  position: absolute;
+  right: -10px;
+  bottom: -35px;
+  width: 210px;
+  height: 110px;
+  background-image: radial-gradient(rgba(227, 49, 36, .13) 1px, transparent 1px);
+  background-size: 10px 10px;
+  opacity: .65
+}
+
+.about-contact-icon {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  background: #111722;
+  border: 1px solid #e33124;
+  box-shadow: 0 0 0 7px rgba(227, 49, 36, .08);
+  position: relative;
+  z-index: 1
+}
+
+.about-contact-icon svg {
+  width: 42px;
+  height: 42px;
+  fill: none;
+  stroke: #e33124;
+  stroke-width: 2.6;
+  stroke-linecap: round;
+  stroke-linejoin: round
+}
+
+.about-contact-copy {
+  border-left: 1px solid #aeb3bd;
+  padding-left: 28px;
+  position: relative;
+  z-index: 1
+}
+
+.about-contact-copy h2 {
+  font-size: 27px;
+  letter-spacing: -.035em;
+  color: #171a2b;
+  margin-bottom: 6px
+}
+
+.about-contact-copy p {
+  font-size: 13px;
+  line-height: 1.6;
+  color: #3f485c;
+  max-width: 580px
+}
+
+.about-contact-btn {
+  position: relative;
+  z-index: 1;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  justify-content: center;
+  min-width: 140px;
+  padding: 14px 22px;
+  border-radius: 5px;
+  background: #111722;
+  color: #fff;
+  border: 1px solid #e33124;
+  font-size: 13px;
+  font-weight: 700;
+  transition: .25s ease
+}
+
+.about-contact-btn:hover {
+  background: #e33124;
+  transform: translateY(-2px)
+}
+
+.about-contact-btn span {
+  font-size: 16px
+}
+
+.about-reveal {
+  opacity: 0;
+  transform: translateY(18px);
+  transition: opacity .55s ease var(--delay), transform .55s ease var(--delay)
+}
+
+.about-reveal.revealed {
+  opacity: 1;
+  transform: none
+}
+
+@media(max-width:1000px) {
+  .why-grid {
+    grid-template-columns: repeat(3, 1fr)
+  }
+
+  .why-item:nth-child(3) {
+    border-right: 0
+  }
+
+  .why-item:nth-child(n+4) {
+    border-top: 1px solid #dfe3eb
+  }
+
+  .about-contact-card {
+    grid-template-columns: 90px 1fr;
+    gap: 22px
+  }
+
+  .about-contact-btn {
+    grid-column: 2;
+    justify-self: start
+  }
+}
+
+@media(max-width:720px) {
+  .about-page {
+    padding-top: 82px
+  }
+
+  .about-breadcrumb {
+    padding-top: 20px
+  }
+
+  .about-intro-page {
+    padding: 22px 0 36px
+  }
+
+  .about-intro-page p {
+    font-size: 15px
+  }
+
+  .why-choose {
+    padding: 30px 0 36px
+  }
+
+  .why-grid {
+    grid-template-columns: 1fr
+  }
+
+  .why-item,
+  .why-item:nth-child(3) {
+    border-right: 0;
+    border-bottom: 1px solid #dfe3eb;
+    padding: 24px 18px 26px
+  }
+
+  .why-item:last-child {
+    border-bottom: 0
+  }
+
+  .why-item:nth-child(n+4) {
+    border-top: 0
+  }
+
+  .capabilities-page {
+    padding-top: 40px
+  }
+
+  .capability-item {
+    grid-template-columns: 14px 1fr;
+    padding: 16px 0
+  }
+
+  .about-contact-section {
+    padding: 24px 0 34px
+  }
+
+  .about-contact-card {
+    grid-template-columns: 1fr;
+    padding: 26px 22px;
+    gap: 18px;
+    text-align: center
+  }
+
+  .about-contact-icon {
+    margin: 0 auto
+  }
+
+  .about-contact-copy {
+    border-left: 0;
+    border-top: 1px solid #aeb3bd;
+    padding: 18px 0 0
+  }
+
+  .about-contact-copy h2 {
+    font-size: 25px
+  }
+
+  .about-contact-btn {
+    grid-column: auto;
+    justify-self: center
+  }
+}

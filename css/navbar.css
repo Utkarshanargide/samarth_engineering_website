@@ -1,0 +1,115 @@
+/* ================================================================
+   NAVBAR SECTION
+   Samarth Engineering black navigation with existing navigation labels preserved.
+================================================================ */
+.site-header {
+   position: absolute;
+   top: 0;
+   left: 0;
+   right: 0;
+   z-index: 100;
+   padding: 0
+}
+
+.navbar {
+   width: 100%;
+   max-width: none;
+   margin: 0;
+   min-height: 82px;
+   background: #050505;
+   display: flex;
+   align-items: center;
+   justify-content: space-between;
+   padding: 0 var(--edge-space);
+   box-shadow: 0 10px 35px rgba(0, 0, 0, .24)
+}
+
+.brand {
+   display: flex;
+   align-items: center;
+   min-width: 205px
+}
+
+.brand img {
+   width: 205px;
+   height: auto;
+   max-height: 68px;
+   object-fit: contain;
+   object-position: left center
+}
+
+.nav-menu {
+   display: flex;
+   align-items: center;
+   gap: 8px
+}
+
+.nav-link {
+   position: relative;
+   padding: 10px 15px;
+   color: #f5f5f5;
+   font-size: 16px;
+   font-weight: 700;
+   letter-spacing: .02em;
+   transition: .25s ease
+}
+
+.nav-link:after {
+   content: "";
+   position: absolute;
+   left: 15px;
+   right: 15px;
+   bottom: 3px;
+   height: 2px;
+   background: #e52618;
+   transform: scaleX(0);
+   transform-origin: left;
+   transition: .25s
+}
+
+.nav-link:hover,
+.nav-link.active {
+   color: #fff
+}
+
+.nav-link:hover:after,
+.nav-link.active:after {
+   transform: scaleX(1)
+}
+
+.nav-contact {
+   display: flex;
+   gap: 8px;
+   align-items: center;
+   background: #e52618;
+   color: #fff !important;
+   border-radius: 7px;
+   margin-left: 8px;
+   padding: 13px 20px
+}
+
+.nav-contact:after {
+   display: none
+}
+
+.nav-contact:hover {
+   background: #ff3a2b;
+   color: #fff !important
+}
+
+.nav-toggle {
+   display: none;
+   width: 44px;
+   height: 44px;
+   border-radius: 50%;
+   border: 1px solid rgba(255, 255, 255, .22);
+   padding: 12px
+}
+
+.nav-toggle span {
+   display: block;
+   height: 2px;
+   background: #fff;
+   margin: 4px 0;
+   transition: .3s
+}

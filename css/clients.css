@@ -1,0 +1,137 @@
+/* ================================================================
+   TRUSTED PARTNERS
+================================================================ */
+.clients {
+   position: relative;
+   overflow: hidden;
+   background: #fff;
+   color: var(--ink);
+   isolation: isolate;
+   padding: 78px 0 112px
+}
+
+.clients-inner {
+   position: relative;
+   z-index: 1
+}
+
+.clients-heading {
+   text-align: center;
+   margin: 0 auto 58px
+}
+
+.clients-heading h2 {
+   margin: 0;
+   font-size: clamp(44px, 5vw, 64px);
+   line-height: 1.02;
+   letter-spacing: -.055em;
+   font-weight: 700;
+   color: #12182b
+}
+
+.client-logo-viewport {
+   overflow: hidden;
+   width: 100%;
+   padding: 8px 0 22px;
+   mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%);
+   -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 5%, #000 95%, transparent 100%)
+}
+
+.client-logo-track {
+   display: flex;
+   align-items: center;
+   gap: 58px;
+   width: max-content;
+   will-change: transform;
+   padding: 12px 48px
+}
+
+.client-logo-card {
+   flex: 0 0 220px;
+   width: 220px;
+   height: 142px;
+   display: flex;
+   align-items: center;
+   justify-content: center;
+   background: #fff;
+   border: 1px solid rgba(25, 31, 45, .18);
+   border-radius: 2px;
+   box-shadow: 0 8px 20px rgba(16, 24, 40, .18);
+   overflow: hidden;
+   transition: transform .3s ease, box-shadow .3s ease
+}
+
+.client-logo-card:hover {
+   transform: translateY(-5px);
+   box-shadow: 0 14px 28px rgba(16, 24, 40, .22)
+}
+
+.client-logo-card img {
+   display: block;
+   width: 100%;
+   height: 100%;
+   object-fit: contain
+}
+
+@media(max-width:1050px) {
+   .clients {
+      padding: 92px 0 98px
+   }
+
+   .clients-heading {
+      margin-bottom: 48px
+   }
+
+   .client-logo-track {
+      gap: 42px;
+      padding-inline: 36px
+   }
+
+   .client-logo-card {
+      flex-basis: 200px;
+      width: 200px;
+      height: 130px
+   }
+}
+
+@media(max-width:800px) {
+   .clients {
+      padding: 78px 0 86px
+   }
+
+   .clients-heading {
+      margin-bottom: 40px
+   }
+
+   .clients-heading h2 {
+      font-size: clamp(38px, 8vw, 52px)
+   }
+
+   .client-logo-track {
+      gap: 32px;
+      padding-inline: 28px
+   }
+
+   .client-logo-card {
+      flex-basis: 180px;
+      width: 180px;
+      height: 118px
+   }
+}
+
+@media(max-width:520px) {
+   .clients {
+      padding: 68px 0 76px
+   }
+
+   .client-logo-track {
+      gap: 24px;
+      padding-inline: 20px
+   }
+
+   .client-logo-card {
+      flex-basis: 160px;
+      width: 160px;
+      height: 105px
+   }
+}

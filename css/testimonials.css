@@ -1,0 +1,126 @@
+/* ================================================================
+   TESTIMONIALS SECTION
+================================================================ */
+.testimonials {
+   background: #fff
+}
+
+.testimonial-controls {
+   display: flex;
+   gap: 8px
+}
+
+.testimonial-controls button {
+   width: 44px;
+   height: 44px;
+   border: 1px solid var(--line);
+   border-radius: 50%;
+   font-size: 18px;
+   color: var(--blue);
+   transition: .25s
+}
+
+.testimonial-controls button:hover {
+   background: var(--blue);
+   color: #fff;
+   border-color: var(--blue)
+}
+
+.testimonial-track {
+   position: relative;
+   min-height: 310px
+}
+
+.testimonial-card {
+   display: none;
+   grid-template-columns: 90px 1fr;
+   grid-template-rows: 1fr auto;
+   background: var(--tint);
+   border-radius: 24px;
+   padding: 48px 55px;
+   min-height: 310px
+}
+
+.testimonial-card.active {
+   display: grid;
+   animation: fadeSlide .5s ease
+}
+
+.quote-mark {
+   font: 800 80px/1 Manrope;
+   color: var(--cyan);
+   opacity: .55
+}
+
+.testimonial-card p {
+   grid-column: 2;
+   font: 600 clamp(22px, 3vw, 34px)/1.35 Manrope;
+   color: var(--ink);
+   max-width: 900px;
+   letter-spacing: -.035em;
+   margin-top: 8px
+}
+
+.testimonial-person {
+   grid-column: 2;
+   display: flex;
+   align-items: center;
+   gap: 12px;
+   margin-top: 20px
+}
+
+.avatar {
+   width: 42px;
+   height: 42px;
+   border-radius: 50%;
+   display: grid;
+   place-items: center;
+   background: var(--blue);
+   color: #fff;
+   font-size: 10px;
+   font-weight: 800
+}
+
+.testimonial-person strong {
+   display: block;
+   font-size: 12px
+}
+
+.testimonial-person small {
+   display: block;
+   color: #9297a8;
+   font-size: 10px;
+   margin-top: 2px
+}
+
+.testimonial-dots {
+   display: flex;
+   justify-content: center;
+   gap: 6px;
+   margin-top: 22px
+}
+
+.testimonial-dots button {
+   width: 7px;
+   height: 7px;
+   border-radius: 99px;
+   background: #d5d9e4;
+   transition: .25s
+}
+
+.testimonial-dots button.active {
+   width: 28px;
+   background: var(--cyan)
+}
+
+@keyframes fadeSlide {
+   from {
+      opacity: 0;
+      transform: translateX(20px)
+   }
+
+   to {
+      opacity: 1;
+      transform: none
+   }
+}

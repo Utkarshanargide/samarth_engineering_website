@@ -1,0 +1,132 @@
+/* ================================================================
+   HERO SECTION
+   Existing hero layout preserved with a smooth horizontal image slider.
+================================================================ */
+.hero {
+  position: relative;
+  min-height: 100vh;
+  height: 100vh;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.hero-video {
+  display: none
+}
+
+.hero-slides {
+  position: absolute;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  background: var(--navy);
+}
+
+.hero-track {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  transform: translate3d(0, 0, 0);
+  transition: transform .9s cubic-bezier(.77, 0, .18, 1);
+  will-change: transform;
+}
+
+.hero-slide {
+  position: relative;
+  inset: auto;
+  flex: 0 0 100%;
+  width: 100%;
+  height: 100%;
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  opacity: 1;
+  transform: none;
+  will-change: auto;
+}
+
+.hero-slide-1 {
+  background-image: url("../assets/images/hero/hero-slide-1.jpg");
+}
+
+.hero-slide-2 {
+  background-image: url("../assets/images/hero/hero-slide-2.jpg");
+}
+
+.hero-slide-3 {
+  background-image: url("../assets/images/hero/hero-slide-3.jpg");
+}
+
+.hero-shade {
+  display: none !important
+}
+
+.hero-grid {
+  display: none
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  width: calc(100% - (var(--edge-space) * 2));
+  max-width: none;
+  margin-inline: auto;
+  padding-top: 82px;
+}
+
+.hero-title {
+  max-width: 850px;
+  margin: 0;
+  font-size: clamp(48px, 5.25vw, 76px);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  font-weight: 800;
+}
+
+.hero-title em {
+  color: #e52618;
+  font-style: normal
+}
+
+.hero-title span {
+  color: #fff;
+  font-style: normal
+}
+
+.hero-copy {
+  max-width: 610px;
+  color: #fff;
+  font-size: 16px;
+  line-height: 1.75;
+  margin: 26px 0 32px;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 12px;
+  flex-wrap: wrap
+}
+
+.hero-actions .btn {
+  min-width: 170px
+}
+
+.hero-actions .btn-primary {
+  background: #e52618;
+  color: #fff;
+  box-shadow: 0 12px 30px rgba(229, 38, 24, .30)
+}
+
+.hero-actions .btn-primary:hover {
+  background: #ff3a2b;
+  box-shadow: 0 16px 38px rgba(229, 38, 24, .38)
+}
+
+@media (prefers-reduced-motion:reduce) {
+  .hero-track {
+    transition: none
+  }
+}

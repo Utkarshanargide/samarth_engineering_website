@@ -1,0 +1,652 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Techno Crafts — precision laser cutting and metal fabrication solutions for modern industry.">
+  <meta name="theme-color" content="#252b8d">
+  <title>Techno Crafts | Precision Laser Cutting</title>
+
+  <!-- Google Fonts for a polished industrial/technology look -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Section styles: intentionally separated so each area is easy to maintain -->
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/navbar.css">
+  <link rel="stylesheet" href="css/hero.css">
+  <link rel="stylesheet" href="css/about.css">
+  <link rel="stylesheet" href="css/services.css">
+  <link rel="stylesheet" href="css/projects.css">
+  <link rel="stylesheet" href="css/client-reviews.css">
+  <link rel="stylesheet" href="css/clients.css">
+  <link rel="stylesheet" href="css/footer.css">
+  <link rel="stylesheet" href="css/responsive.css">
+
+  <style id="contact-section-styles">
+    #contact.contact-section {
+      position: relative;
+      min-height: 0;
+      width: 100%;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 78px 6vw 82px;
+      background:
+        radial-gradient(circle at 8% 78%, rgba(220, 48, 32, .28), transparent 28%),
+        radial-gradient(circle at 92% 24%, rgba(93, 111, 138, .20), transparent 30%),
+        linear-gradient(135deg, #080b12 0%, #101722 52%, #0a0d14 100%);
+      color: #fff;
+      box-sizing: border-box;
+    }
+
+    #contact .contact-content {
+      position: relative;
+      z-index: 2;
+      width: min(920px, 100%);
+      text-align: center;
+      margin: 0 auto;
+    }
+
+    #contact .contact-content h2 {
+      margin: 0 0 22px;
+      color: #fff;
+      font-size: clamp(44px, 5vw, 72px);
+      line-height: 1;
+      font-weight: 700;
+      letter-spacing: -0.045em;
+    }
+
+    #contact .contact-content p {
+      width: min(700px, 100%);
+      margin: 0 auto 32px;
+      color: rgba(255, 255, 255, .82);
+      font-size: clamp(15px, 1.15vw, 18px);
+      line-height: 1.6;
+    }
+
+    #contact .contact-cta {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-width: 250px;
+      min-height: 58px;
+      padding: 0 30px;
+      border: 1.5px solid #df3525;
+      border-radius: 7px;
+      color: #fff;
+      background: transparent;
+      text-decoration: none;
+      font-size: 14px;
+      font-weight: 700;
+      letter-spacing: .12em;
+      transition: background .28s ease, color .28s ease, transform .28s ease, box-shadow .28s ease;
+    }
+
+    #contact .contact-cta:hover {
+      color: #fff;
+      background: #df3525;
+      transform: translateY(-2px);
+      box-shadow: 0 14px 35px rgba(223, 53, 37, .25);
+    }
+
+    #contact .contact-bg-lines::before,
+    #contact .contact-bg-lines::after {
+      content: "";
+      position: absolute;
+      width: 430px;
+      height: 230px;
+      opacity: .14;
+      border-radius: 50%;
+      pointer-events: none;
+    }
+
+    #contact .contact-bg-lines::before {
+      top: -80px;
+      left: -120px;
+      border-top: 1px solid rgba(255, 255, 255, .6);
+      border-bottom: 1px solid rgba(255, 255, 255, .3);
+      transform: rotate(-18deg);
+      box-shadow: 0 22px 0 rgba(255, 255, 255, .15), 0 44px 0 rgba(255, 255, 255, .12), 0 66px 0 rgba(255, 255, 255, .08);
+    }
+
+    #contact .contact-bg-lines::after {
+      right: -120px;
+      bottom: -90px;
+      border-top: 1px solid rgba(255, 255, 255, .55);
+      border-bottom: 1px solid rgba(255, 255, 255, .25);
+      transform: rotate(-18deg);
+      box-shadow: 0 22px 0 rgba(255, 255, 255, .15), 0 44px 0 rgba(255, 255, 255, .12), 0 66px 0 rgba(255, 255, 255, .08);
+    }
+
+    @media (max-width: 768px) {
+      #contact.contact-section {
+        min-height: 0;
+        padding: 64px 22px 68px;
+      }
+
+      #contact .contact-content h2 {
+        font-size: clamp(42px, 12vw, 64px);
+      }
+
+      #contact .contact-break {
+        display: none;
+      }
+
+      #contact .contact-content p {
+        font-size: 16px;
+      }
+
+      #contact .contact-cta {
+        min-width: 220px;
+      }
+    }
+  </style>
+
+</head>
+
+<body>
+  <!-- ==============================================================
+       PAGE LOADER
+  ============================================================== -->
+  <div class="page-loader" id="pageLoader" aria-hidden="true">
+    <div class="loader-mark"></div>
+    <span>TECHNO CRAFTS</span>
+  </div>
+
+  <!-- ==============================================================
+       NAVBAR
+  ============================================================== -->
+  <header class="site-header" id="siteHeader">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="#home" data-route="home" aria-label="Techno Crafts home">
+        <img src="assets/images/logo/samarth-engineering-logo.png" alt="Samarth Engineering — Laser Cutting & Bending">
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Open navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <div class="nav-menu" id="navMenu">
+        <a href="#home" data-route="home" class="nav-link active">Home</a>
+        <a href="about.html" class="nav-link">About Us</a>
+        <a href="#services" data-route="home" data-scroll="services" class="nav-link">Services</a>
+        <a href="gallery.html" class="nav-link">Gallery</a>
+        <a href="#contact" data-route="contact" class="nav-link nav-contact">Contact Us <span>→</span></a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ==============================================================
+       APP VIEWS — one HTML file, with lightweight hash routing
+  ============================================================== -->
+  <div id="homeView" class="page-view active-view">
+
+    <!-- ============================================================
+         HERO SECTION
+    ============================================================= -->
+    <section class="hero" id="home" aria-label="Precision laser cutting hero">
+      <div class="hero-slides" aria-hidden="true">
+        <div class="hero-track">
+          <div class="hero-slide hero-slide-1"></div>
+          <div class="hero-slide hero-slide-2"></div>
+          <div class="hero-slide hero-slide-3"></div>
+        </div>
+      </div>
+      <div class="hero-grid"></div>
+
+      <div class="hero-content container">
+        <h1 class="hero-title reveal-up"><span>Precision Engineering</span><br><span>Powerful <em>Solutions.</em></span>
+        </h1>
+        <p class="hero-copy reveal-up">Through our advanced technology and skilled artisans, we transform your ideas
+          into tangible creations, paving the way for innovation and excellence.</p>
+        <div class="hero-actions reveal-up">
+          <a href="#about" data-route="home" data-scroll="about" class="btn btn-primary">Find Out More
+            <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         ABOUT SECTION
+    ============================================================ -->
+    <section class="about section" id="about">
+      <div class="container about-container">
+        <div class="about-intro reveal-up">
+          <div class="eyebrow">ABOUT US</div>
+
+          <div class="about-intro-grid">
+            <h2>Precision Engineering.<br>Built on <span>Trust.</span></h2>
+
+            <div class="about-intro-copy">
+              <p>
+                Samarth Engineering, founded in 2021, is a certified company specializing in precision laser cutting,
+                CNC bending and sheet metal fabrication. We deliver high quality products with a commitment to
+                excellence, innovation, and customer satisfaction.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="about-image-showcase reveal-up">
+          <div class="about-image about-image-left">
+            <img src="assets/images/gallery/laser-cutting-process.jpg"
+              alt="Precision laser cutting machine cutting sheet metal" loading="lazy">
+          </div>
+
+          <div class="about-image about-image-right">
+            <img src="assets/images/about/factory-machines.png"
+              alt="Samarth Engineering industrial fabrication machinery" loading="lazy">
+          </div>
+
+          <a href="about.html" class="about-know-btn" aria-label="Know more about Samarth Engineering">
+            <span>Know More</span><span class="about-know-arrow">→</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         SERVICES SECTION
+    ============================================================ -->
+    <section class="services section" id="services">
+      <div class="container">
+        <div class="services-intro reveal-up">
+          <div class="eyebrow">WHAT WE <span class="accent">PROVIDE</span></div>
+        </div>
+
+        <div class="service-carousel reveal-up" aria-label="Services we provide">
+          <div class="service-track" id="serviceTrack">
+            <article class="service-card" data-service-index="0">
+              <img src="assets/images/gallery/laser-cutting-process.jpg"
+                alt="Laser cutting machine processing sheet metal" loading="lazy">
+              <div class="service-overlay"></div>
+              <div class="service-card-content">
+                <h3>Laser Cutting Machine</h3>
+                <a href="#contact" data-route="contact" class="service-link">Learn More <span>→</span></a>
+              </div>
+            </article>
+
+            <article class="service-card" data-service-index="1">
+              <img src="assets/images/gallery/factory-floor.webp" alt="Metal fabrication workshop and machinery"
+                loading="lazy">
+              <div class="service-overlay"></div>
+              <div class="service-card-content">
+                <h3>Fabrication</h3>
+                <a href="#contact" data-route="contact" class="service-link">Learn More <span>→</span></a>
+              </div>
+            </article>
+
+            <article class="service-card" data-service-index="2">
+              <img src="assets/images/about/factory-machines.png" alt="CNC bending and sheet metal forming machinery"
+                loading="lazy">
+              <div class="service-overlay"></div>
+              <div class="service-card-content">
+                <h3>CNC Bending</h3>
+                <a href="#contact" data-route="contact" class="service-link">Learn More <span>→</span></a>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <div class="services-cta reveal-up">
+          <a href="#contact" data-route="contact" class="services-cta-link">Explore Our Services <span>→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         PROJECTS SECTION
+    ============================================================ -->
+
+    <section id="contact" class="contact-section">
+      <div class="contact-bg-lines" aria-hidden="true"></div>
+      <div class="contact-content">
+        <h2>Have a Project<br class="contact-break"> in Mind?</h2>
+        <p>Tell us what you need. Our team is ready to deliver reliable laser cutting, fabrication, and CNC bending
+          solutions tailored to your requirements.</p>
+        <a href="#contact" class="contact-cta">CONTACT US</a>
+      </div>
+    </section>
+
+
+    <!-- ============================================================
+         CLIENT REVIEWS SECTION
+    ============================================================= -->
+    <section class="client-reviews section" id="client-reviews">
+      <div class="container">
+        <div class="client-reviews-heading reveal-up">
+          <div class="client-reviews-title">
+            <h2>What Our Clients <span>Say</span></h2>
+          </div>
+          <p>We take pride in delivering precision, quality, and reliability. Here’s what our clients have to say about
+            working with Techno Crats.</p>
+        </div>
+
+        <div class="client-review-viewport" id="client-reviewTrack" aria-live="polite">
+          <div class="client-review-track">
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>Techno Crats delivered exceptional precision in every component. Their attention to detail and timely
+                delivery truly exceeded our expectations.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Rahul Mehta</strong><small>Procurement Manager</small></div>
+              </div>
+            </article>
+
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>The team at Techno Crats is highly professional and responsive. Their laser cutting quality is
+                consistent and reliable every time.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Sneha Kulkarni</strong><small>Project Engineer</small></div>
+              </div>
+            </article>
+
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>We appreciate their commitment to deadlines and the accuracy of the components delivered. A dependable
+                partner for industrial projects.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Vikram Deshmukh</strong><small>Operations Head</small></div>
+              </div>
+            </article>
+
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>From detailed drawings to finished parts, the entire process was smooth, precise, and professionally
+                handled by their team.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Arjun Shah</strong><small>Production Manager</small></div>
+              </div>
+            </article>
+
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>The quality of the laser-cut edges and the consistency across our production batch were exactly what we
+                needed.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Neha Joshi</strong><small>Quality Engineer</small></div>
+              </div>
+            </article>
+
+            <article class="client-review-card">
+              <div class="quote-mark">“</div>
+              <p>Fast turnaround, clear communication, and dependable results. Techno Crats has become a trusted
+                fabrication partner for us.</p>
+              <div class="client-review-divider"></div>
+              <div class="client-review-person">
+                <div><strong>Rohan Patil</strong><small>Project Manager</small></div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================================================
+         OUR CLIENTS SECTION
+    ============================================================= -->
+    <section class="clients section" id="clients">
+      <div class="container clients-inner">
+        <div class="clients-heading reveal-up">
+          <h2>Trusted Partners</h2>
+        </div>
+
+        <div class="client-logo-viewport" id="clientLogoViewport" aria-label="Trusted partners">
+          <div class="client-logo-track" id="clientLogoTrack">
+            <div class="client-logo-card"><img src="assets/images/clients/ne.png" alt="NE client logo" loading="lazy">
+            </div>
+            <div class="client-logo-card"><img src="assets/images/clients/deshmukh-industries.png"
+                alt="Deshmukh Industries client logo" loading="lazy"></div>
+            <div class="client-logo-card"><img src="assets/images/clients/natraj.png" alt="Natraj client logo"
+                loading="lazy"></div>
+            <div class="client-logo-card"><img src="assets/images/clients/clean-electric.png"
+                alt="Clean Electric client logo" loading="lazy"></div>
+            <div class="client-logo-card"><img src="assets/images/clients/techno-lift.png" alt="Techno Lift client logo"
+                loading="lazy"></div>
+            <div class="client-logo-card"><img src="assets/images/clients/siddharth-mechworks.png"
+                alt="Siddharth Mechanical Works client logo" loading="lazy"></div>
+            <div class="client-logo-card"><img src="assets/images/clients/cosmos.png" alt="Cosmos client logo"
+                loading="lazy"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ==============================================================
+       GALLERY VIEW — deliberately separate from the home page
+  ============================================================== -->
+  <main id="galleryView" class="page-view inner-page" hidden>
+    <section class="inner-hero gallery-hero">
+      <div class="container inner-hero-content">
+        <div class="eyebrow light">PROJECT GALLERY</div>
+        <h1>Precision in <span>motion.</span></h1>
+        <p>A visual showcase for machines, cutting processes and fabrication environments. Replace these starter assets
+          with the client's approved project photography.</p>
+      </div>
+    </section>
+
+    <section class="section gallery-section">
+      <div class="container">
+        <div class="gallery-toolbar reveal-up">
+          <div>
+            <div class="eyebrow">WORKFLOWS & MACHINES</div>
+            <h2>Inside the <span>process.</span></h2>
+          </div>
+          <div class="gallery-filters" id="galleryFilters"><button class="active" data-filter="all">All</button><button
+              data-filter="cutting">Cutting</button><button data-filter="factory">Factory</button><button
+              data-filter="welding">Welding</button></div>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button class="gallery-item gallery-wide reveal-up" data-category="cutting"
+            data-image="assets/images/gallery/laser-cutting-process.jpg" data-title="Laser cutting in action">
+            <img src="assets/images/gallery/laser-cutting-process.jpg" alt="Laser cutting metal with sparks"
+              loading="lazy"><span>Laser cutting / Precision</span>
+          </button>
+          <button class="gallery-item reveal-up" data-category="factory"
+            data-image="assets/images/gallery/factory-machines.webp" data-title="Fabrication floor">
+            <img src="assets/images/gallery/factory-machines.webp" alt="Modern fabrication machines in a factory"
+              loading="lazy"><span>Factory / Production</span>
+          </button>
+          <button class="gallery-item reveal-up" data-category="welding"
+            data-image="assets/images/gallery/laser-welding.png" data-title="Laser welding cell">
+            <img src="assets/images/gallery/laser-welding.png" alt="Industrial laser welding machine"
+              loading="lazy"><span>Welding / Assembly</span>
+          </button>
+          <button class="gallery-item reveal-up" data-category="factory"
+            data-image="assets/images/gallery/factory-floor.webp" data-title="Sheet metal workshop">
+            <img src="assets/images/gallery/factory-floor.webp" alt="Sheet metal fabrication workshop"
+              loading="lazy"><span>Workshop / Equipment</span>
+          </button>
+          <button class="gallery-item reveal-up" data-category="cutting"
+            data-image="assets/images/gallery/laser-sparks.jpg" data-title="High-energy cutting">
+            <img src="assets/images/gallery/laser-sparks.jpg" alt="Industrial laser cutting sparks"
+              loading="lazy"><span>Cutting / High energy</span>
+          </button>
+          <button class="gallery-item gallery-tall reveal-up" data-category="welding"
+            data-image="assets/images/gallery/welding-cell.png" data-title="Automated welding setup">
+            <img src="assets/images/gallery/welding-cell.png" alt="Automated industrial welding setup"
+              loading="lazy"><span>Welding / Automation</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==============================================================
+       CONTACT VIEW — deliberately separate from the home page
+  ============================================================== -->
+  <main id="contactView" class="page-view inner-page" hidden>
+    <section class="inner-hero contact-hero">
+      <div class="container inner-hero-content">
+        <div class="eyebrow light">START A CONVERSATION</div>
+        <h1>Tell us what you<br><span>need to make.</span></h1>
+        <p>Share a drawing, material requirement or production brief and turn it into a clear next step.</p>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container contact-grid">
+        <div class="contact-copy reveal-left">
+          <div class="eyebrow">CONTACT US</div>
+          <h2>Let's build the<br><span>right process.</span></h2>
+          <p>Contact details below are starter placeholders until the client provides the official phone number, email
+            and address.</p>
+          <div class="contact-details">
+            <a href="tel:+910000000000"><span>01</span>
+              <div><small>CALL</small><strong>+91 00000 00000</strong></div>
+            </a>
+            <a href="mailto:hello@technocrafts.example"><span>02</span>
+              <div><small>EMAIL</small><strong>hello@technocrafts.example</strong></div>
+            </a>
+            <div><span>03</span>
+              <div><small>LOCATION</small><strong>Industrial Area, Maharashtra, India</strong></div>
+            </div>
+          </div>
+        </div>
+
+        <form class="contact-form reveal-right" id="contactForm">
+          <div class="form-heading"><span>PROJECT ENQUIRY</span><small>Fields marked * are required</small></div>
+          <div class="form-row"><label>Full name *<input name="name" type="text" placeholder="Your name"
+                required></label><label>Work email *<input name="email" type="email" placeholder="you@company.com"
+                required></label></div>
+          <div class="form-row"><label>Phone<input name="phone" type="tel"
+                placeholder="+91"></label><label>Service<select name="service">
+                <option>Fiber Laser Cutting</option>
+                <option>Laser Welding</option>
+                <option>Sheet Metal Fabrication</option>
+                <option>Custom Components</option>
+              </select></label></div>
+          <label>Project brief *<textarea name="message" rows="6"
+              placeholder="Tell us about material, thickness, quantity, drawing or delivery requirement..."
+              required></textarea></label>
+          <button class="btn btn-primary" type="submit">Send Enquiry <span>↗</span></button>
+          <p class="form-note" id="formNote">This demo form validates locally. Connect it to the client's email/CRM
+            before launch.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- ==============================================================
+       FOOTER — shared by all views
+  ============================================================== -->
+  <footer class="site-footer">
+    <div class="footer-main container">
+      <div class="footer-brand">
+        <a class="footer-logo" href="#home" data-route="home" aria-label="Samarth Engineering home">
+          <img src="assets/images/logo/samarth-engineering-logo.png"
+            alt="Samarth Engineering — Laser Cutting & Bending">
+        </a>
+        <p class="footer-tagline">Laser Cutting &amp; Bending</p>
+        <p class="footer-description">Founded in 2021, Samarth Engineering delivers precision laser cutting, CNC bending
+          and sheet metal fabrication with a commitment to quality and customer satisfaction.</p>
+
+        <div class="footer-social">
+          <h4>Follow Us</h4>
+          <div class="footer-social-links" aria-label="Social media links">
+            <a href="#" class="footer-social-link" aria-label="Instagram" title="Instagram">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="3" y="3" width="18" height="18" rx="5"></rect>
+                <circle cx="12" cy="12" r="4.2"></circle>
+                <circle cx="17.4" cy="6.6" r="1"></circle>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="LinkedIn" title="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <rect x="4" y="4" width="16" height="16" rx="2"></rect>
+                <path d="M8 10v7"></path>
+                <path d="M8 7.2v.1"></path>
+                <path d="M11.5 17v-4.1a2.9 2.9 0 0 1 5.8 0V17"></path>
+                <path d="M11.5 10v7"></path>
+              </svg>
+            </a>
+            <a href="#" class="footer-social-link" aria-label="Facebook" title="Facebook">
+              <svg viewBox="0 0 24 24" aria-hidden="true">
+                <path
+                  d="M13.6 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.6 1.7-1.6h1.7V3.8c-.3 0-1.3-.1-2.4-.1-2.4 0-4 1.5-4 4.1V10H8v3h2.6v8">
+                </path>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <a href="#home" data-route="home">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="#services" data-route="home" data-scroll="services">Services</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="#contact" data-route="contact">Contact Us</a>
+      </div>
+
+      <div class="footer-col">
+        <h4>Capabilities</h4>
+        <a href="#services" data-route="home" data-scroll="services">Sheet Metal Laser Cutting</a>
+        <a href="#services" data-route="home" data-scroll="services">CNC Bending</a>
+        <a href="#services" data-route="home" data-scroll="services">Fabrication</a>
+        <a href="#services" data-route="home" data-scroll="services">Design &amp; Prototyping</a>
+      </div>
+
+      <div class="footer-col footer-contact">
+        <h4>Get in Touch</h4>
+        <p><strong>Office:</strong><br>Chanakya Heights, Sr. No. 82/1/1, Flat No. 27,<br>Shriram Colony, Dighi, Pune 411
+          015</p>
+        <p><strong>Works:</strong><br>Plot No. 208 C, W Block, MIDC,<br>Bhosari, Pune 411 026</p>
+      </div>
+
+      <div class="footer-col footer-contact footer-contact-last">
+        <h4>Contact</h4>
+        <a class="footer-contact-email" href="mailto:samartheng2021@gmail.com">samartheng2021@gmail.com</a>
+        <a class="footer-contact-website" href="https://www.samarthengineering.com" target="_blank"
+          rel="noopener">www.samarthengineering.com</a>
+        <a href="tel:+919689250304">Suraj Deshmukh: 9689250304</a>
+        <a href="tel:+918830558223">Akash Deshmukh: 8830558223</a>
+      </div>
+    </div>
+
+    <div class="footer-bottom container">
+      <span>© <span id="currentYear"></span> Samarth Engineering. All rights reserved.</span>
+      <span>Laser Cutting &amp; Bending · Precision · Quality</span>
+    </div>
+  </footer>
+
+  <!-- ==============================================================
+       LIGHTBOX
+  ============================================================== -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close image">×</button>
+    <img id="lightboxImage" src="" alt="">
+    <div class="lightbox-caption" id="lightboxCaption"></div>
+  </div>
+
+  <!-- Section scripts: intentionally separated as requested -->
+  <script src="js/navbar.js"></script>
+  <script src="js/hero.js"></script>
+  <script src="js/about.js"></script>
+  <script src="js/services.js"></script>
+  <script src="js/projects.js"></script>
+  <script src="js/client-reviews.js"></script>
+  <script src="js/clients.js"></script>
+  <script src="js/footer.js"></script>
+  <script src="js/gallery.js"></script>
+  <script src="js/contact.js"></script>
+  <script src="js/app.js"></script>
+</body>
+
+</html>

@@ -1,0 +1,241 @@
+/* ================================================================
+   SERVICES SECTION
+   Full desktop-screen three-card image showcase.
+================================================================ */
+
+.services {
+  background: #fff;
+  min-height: calc(100vh - 82px);
+  padding: clamp(58px, 7vh, 82px) 0 clamp(48px, 6vh, 68px);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+}
+
+.services>.container {
+  width: min(1320px, calc(100% - 48px));
+}
+
+.services-intro {
+  text-align: left;
+  margin: 0 0 clamp(34px, 4vh, 44px);
+}
+
+.services-intro .eyebrow {
+  margin: 0;
+  display: block;
+  font-family: Manrope, Inter, sans-serif;
+  font-size: clamp(42px, 4.6vw, 60px);
+  line-height: .98;
+  letter-spacing: -.06em;
+  font-weight: 800;
+  color: #111827;
+}
+
+.services .eyebrow::before {
+  display: none !important;
+}
+
+.services-intro .eyebrow .accent {
+  color: #cf2b1f;
+}
+
+.service-carousel {
+  width: 100%;
+  overflow: visible;
+}
+
+.service-track {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(20px, 2.2vw, 32px);
+  width: min(1080px, 100%);
+  margin: 0 auto;
+}
+
+.service-card {
+  position: relative;
+  min-width: 0;
+  height: clamp(430px, 55vh, 540px);
+  overflow: hidden;
+  border-radius: 22px;
+  background: #111;
+  box-shadow: 0 16px 38px rgba(15, 22, 45, .13);
+}
+
+.service-card img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform .55s ease;
+}
+
+.service-card {
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 22px 48px rgba(15, 22, 45, .18);
+}
+
+.service-card:hover img {
+  transform: scale(1.055);
+}
+
+.service-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg,
+      rgba(5, 8, 18, 0) 30%,
+      rgba(5, 8, 18, .12) 46%,
+      rgba(5, 8, 18, .88) 100%);
+}
+
+.service-card-content {
+  position: absolute;
+  left: 26px;
+  right: 26px;
+  bottom: 24px;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 11px;
+}
+
+.service-card-content h3 {
+  margin: 0;
+  color: #fff;
+  font-family: Manrope, Inter, sans-serif;
+  font-size: clamp(20px, 1.65vw, 25px);
+  line-height: 1.12;
+  letter-spacing: -.035em;
+  font-weight: 800;
+}
+
+.service-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: .07em;
+  text-transform: uppercase;
+  padding-bottom: 4px;
+  border-bottom: 1px solid rgba(255, 255, 255, .82);
+  transition: gap .25s ease, color .25s ease, border-color .25s ease;
+}
+
+.service-link span {
+  color: #d93424;
+  font-size: 15px;
+  transition: transform .25s ease;
+}
+
+.service-link:hover {
+  color: #d93424;
+  border-color: #d93424;
+  gap: 11px;
+}
+
+.service-link:hover span {
+  transform: translateX(3px);
+}
+
+.services-cta {
+  margin-top: clamp(30px, 4vh, 42px);
+  text-align: center;
+}
+
+.services-cta-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-width: 218px;
+  min-height: 50px;
+  padding: 0 24px;
+  border: 1px solid #d93424;
+  border-radius: 5px;
+  background: #fff;
+  color: #d93424;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: .05em;
+  text-transform: uppercase;
+  transition: background .25s ease, color .25s ease, transform .25s ease, box-shadow .25s ease;
+}
+
+.services-cta-link span {
+  font-size: 17px;
+  transition: transform .25s ease;
+}
+
+.services-cta-link:hover {
+  background: #d93424;
+  color: #fff;
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(217, 52, 36, .2);
+}
+
+.services-cta-link:hover span {
+  transform: translateX(3px);
+}
+
+@media (max-width: 1050px) {
+  .services {
+    min-height: auto;
+    padding: 72px 0 76px;
+  }
+
+  .services>.container {
+    width: min(1180px, calc(100% - 40px));
+  }
+
+  .service-track {
+    gap: 16px;
+  }
+
+  .service-card {
+    height: 430px;
+  }
+}
+
+@media (max-width: 800px) {
+  .services {
+    padding: 64px 0 70px;
+  }
+
+  .services-intro .eyebrow {
+    font-size: clamp(40px, 10vw, 58px);
+  }
+
+  .service-track {
+    grid-template-columns: 1fr;
+    max-width: 520px;
+    gap: 16px;
+  }
+
+  .service-card {
+    height: 430px;
+  }
+}
+
+@media (max-width: 520px) {
+  .services>.container {
+    width: min(100% - 32px, 520px);
+  }
+
+  .services-intro .eyebrow {
+    font-size: clamp(36px, 11vw, 52px);
+  }
+
+  .service-card-content {
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+  }
+}

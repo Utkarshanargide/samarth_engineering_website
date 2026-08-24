@@ -1,0 +1,231 @@
+/* ================================================================
+   ABOUT SECTION
+   Compact home-page About introduction with a wide split-image showcase.
+================================================================ */
+.about {
+  background: #fff;
+  padding: 48px 0 58px;
+}
+
+.about-container {
+  width: min(1280px, calc(100% - 48px));
+}
+
+.about-intro {
+  margin-bottom: 30px;
+}
+
+.about-intro .eyebrow {
+  color: #cf2b1f;
+  margin-bottom: 22px;
+}
+
+.about-intro .eyebrow::before {
+  display: none !important;
+}
+
+.about-intro-grid {
+  display: grid;
+  grid-template-columns: minmax(520px, 1fr) minmax(420px, 1.08fr);
+  gap: clamp(36px, 5vw, 72px);
+  align-items: start;
+}
+
+.about-intro-grid h2 {
+  margin: 0;
+  font-size: clamp(40px, 3.65vw, 56px);
+  line-height: 1.05;
+  letter-spacing: -.055em;
+  color: #111827;
+}
+
+.about-intro-grid h2 span {
+  color: #cf2b1f;
+}
+
+.about-intro-copy {
+  padding-top: 2px;
+}
+
+.about-intro-copy p {
+  margin: 0;
+  max-width: 720px;
+  color: #3f4652;
+  font-size: clamp(15px, 1.18vw, 17px);
+  line-height: 1.65;
+}
+
+.about-image-showcase {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  width: 100%;
+  height: clamp(340px, 31vw, 450px);
+  overflow: hidden;
+  border-radius: 22px;
+  background: #101216;
+  box-shadow: 0 22px 60px rgba(20, 24, 32, .12);
+}
+
+.about-image {
+  position: relative;
+  height: 100%;
+  overflow: hidden;
+}
+
+.about-image img {
+  width: 100%;
+  height: 100%;
+  display: block;
+  object-fit: cover;
+  transition: transform .7s ease;
+}
+
+.about-image-left img {
+  object-position: center center;
+}
+
+.about-image-right img {
+  object-position: center center;
+}
+
+.about-image-showcase:hover .about-image img {
+  transform: scale(1.018);
+}
+
+/* Thin, subtly curved divider between the two industrial images. */
+.about-image-left::after {
+  content: "";
+  position: absolute;
+  z-index: 2;
+  top: -4%;
+  right: -3px;
+  width: 7px;
+  height: 108%;
+  background: #fff;
+  border-radius: 55% 45% 50% 50% / 4% 4% 4% 4%;
+  transform: rotate(4deg);
+  transform-origin: center;
+  box-shadow: 0 0 1px rgba(255, 255, 255, .35);
+}
+
+.about-know-btn {
+  position: absolute;
+  z-index: 5;
+  left: 50%;
+  top: 68%;
+  transform: translate(-50%, -50%);
+  display: inline-flex;
+  align-items: stretch;
+  min-height: 62px;
+  border: 1.5px solid #cf2b1f;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff;
+  color: #cf2b1f;
+  font-size: 16px;
+  font-weight: 800;
+  box-shadow: 0 14px 34px rgba(15, 18, 25, .18);
+  transition: transform .3s ease, box-shadow .3s ease;
+}
+
+.about-know-btn>span:first-child {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 36px;
+  white-space: nowrap;
+}
+
+.about-know-arrow {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-width: 66px;
+  background: #cf2b1f;
+  color: #fff;
+  font-size: 28px;
+  font-weight: 400;
+  transition: padding .3s ease;
+}
+
+.about-know-btn:hover {
+  transform: translate(-50%, calc(-50% - 3px));
+  box-shadow: 0 18px 40px rgba(15, 18, 25, .22);
+}
+
+.about-know-btn:hover .about-know-arrow {
+  padding-left: 5px;
+}
+
+@media (max-width: 900px) {
+  .about {
+    padding: 52px 0 60px;
+  }
+
+  .about-intro {
+    margin-bottom: 28px;
+  }
+
+  .about-intro-grid {
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .about-intro-copy {
+    padding-top: 0;
+  }
+
+  .about-image-showcase {
+    height: 410px;
+  }
+}
+
+@media (max-width: 620px) {
+  .about {
+    padding: 44px 0 50px;
+  }
+
+  .about-container {
+    width: min(100% - 30px, 1280px);
+  }
+
+  .about-intro .eyebrow {
+    margin-bottom: 16px;
+  }
+
+  .about-intro-grid h2 {
+    font-size: clamp(38px, 10.8vw, 54px);
+  }
+
+  .about-intro-copy p {
+    font-size: 15px;
+    line-height: 1.65;
+  }
+
+  .about-image-showcase {
+    height: 350px;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 17px;
+  }
+
+  .about-image-left::after {
+    right: -3px;
+    width: 5px;
+  }
+
+  .about-know-btn {
+    top: 70%;
+    min-height: 54px;
+    font-size: 14px;
+  }
+
+  .about-know-btn>span:first-child {
+    padding: 0 22px;
+  }
+
+  .about-know-arrow {
+    min-width: 57px;
+    font-size: 24px;
+  }
+}
